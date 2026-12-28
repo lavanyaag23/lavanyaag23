@@ -17,6 +17,8 @@
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+
 ## About
 
 I'm a Computer Science student who enjoys turning a problem into a solution, whether through a DSA question, a new feature, or a project built from scratch.
@@ -35,6 +37,8 @@ I believe in learning by building, improving through practice, and letting the w
 | **Currently** | Learning, building, and preparing for the next chapter of my tech journey |
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
 ## Selected Projects
 
@@ -103,15 +107,55 @@ A capstone project focused on face-recognition attendance and proxy detection.
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+
 ## Toolkit
 
-| Area | Technologies |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,js,sql&theme=dark" height="36" alt="Java, Python, JavaScript, SQL"/> |
-| **Development** | <img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" height="36" alt="HTML, CSS, React, Node.js"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite,vercel&theme=dark" height="36" alt="Git, GitHub, VS Code, MySQL, SQLite, Vercel"/> |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><b>LANGUAGES</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=java,c,python,js&theme=dark" height="42" alt="Java, C, Python, JavaScript"/><br/><br/>
+<img src="https://img.shields.io/badge/SQL-141416?style=flat-square&labelColor=141416" alt="SQL"/>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><b>FRONTEND</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="42" alt="HTML, CSS, JavaScript, React"/>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><b>BACKEND & DATABASES</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,mysql,sqlite&theme=dark" height="42" alt="Node.js, MySQL, SQLite"/>
+<br/><br/>
+</td>
+<td width="50%" align="center" valign="top">
+<br/>
+<sub><b>TOOLS & DEPLOYMENT</b></sub><br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" height="42" alt="Git, GitHub, VS Code, Vercel"/>
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<br/>
+<sub><b>CORE COMPUTER SCIENCE</b></sub><br/><br/>
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-141416?style=flat-square&labelColor=141416" alt="Data Structures & Algorithms"/>
+<img src="https://img.shields.io/badge/Object-Oriented_Programming-141416?style=flat-square&labelColor=141416" alt="Object-Oriented Programming"/>
+<img src="https://img.shields.io/badge/Data_Communication_%26_Networks-141416?style=flat-square&labelColor=141416" alt="Data Communication & Networks"/>
+<br/><br/>
+</td>
+</tr>
+</table>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
 ## Problem Solving
 
@@ -126,6 +170,8 @@ One of my most meaningful coding milestones of 2026.
 [**100 Days repository →**](https://github.com/lavanyaag23/100DaysDSAChallenge) &nbsp;·&nbsp; [**LeetCode profile →**](https://leetcode.com/u/lavanyaag07/)
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
 ## Achievements & Leadership
 
@@ -142,6 +188,8 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+
 ## Developer Journey
 
 | Milestone | What it represents |
@@ -154,6 +202,8 @@ Active participant in coding challenges and developer initiatives, with a strong
 | 2027 | Placements and stronger engineering skills |
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
 ## GitHub Activity
 
@@ -169,6 +219,8 @@ Active participant in coding challenges and developer initiatives, with a strong
 </div>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
 ## What's Next · 2027
 
