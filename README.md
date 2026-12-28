@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Lavanya Agrawal, Computer Science Engineering"/>
+<img src="./header.svg" width="100%" alt="Lavanya Agrawal, Computer Science Engineering"/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-141416?style=for-the-badge&logo=vercel&logoColor=d4af7a)](https://lavanyaagrawal.vercel.app)
-[![GitHub](https://img.shields.io/badge/GITHUB-141416?style=for-the-badge&logo=github&logoColor=d4af7a)](https://github.com/lavanyaag23)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-141416?style=for-the-badge&logo=linkedin&logoColor=d4af7a)](https://linkedin.com/in/lavanya-agrawal-06b57b320)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-141416?style=for-the-badge&logo=leetcode&logoColor=d4af7a)](https://leetcode.com/u/lavanyaag07/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=vercel&logoColor=7cb7ff)](https://lavanyaagrawal.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=7cb7ff)](https://github.com/lavanyaag23)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=7cb7ff)](https://linkedin.com/in/lavanya-agrawal-06b57b320)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-161b22?style=for-the-badge&logo=leetcode&logoColor=7cb7ff)](https://leetcode.com/u/lavanyaag07/)
 
 <sub><em>Building skills, solving problems, and turning ideas into code.</em></sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LeetCode-200%2B%20solved-d4af7a?style=for-the-badge&labelColor=141416" alt="LeetCode: 200+ solved"/>
-<img src="https://img.shields.io/badge/100%20Days%20of%20Code-2nd%20place-c98b8b?style=for-the-badge&labelColor=141416" alt="100 Days of Code: 2nd place"/>
-<img src="https://img.shields.io/badge/Naukri%20Contest-Rank%2031-d4af7a?style=for-the-badge&labelColor=141416" alt="Naukri Contest: Rank 31"/>
+<img src="https://img.shields.io/badge/LeetCode-200%2B%20solved-7cb7ff?style=for-the-badge&labelColor=161b22" alt="LeetCode: 200+ solved"/>
+<img src="https://img.shields.io/badge/100%20Days%20of%20Code-2nd%20place-a5b4fc?style=for-the-badge&labelColor=161b22" alt="100 Days of Code: 2nd place"/>
+<img src="https://img.shields.io/badge/Naukri%20Contest-Rank%2031-7cb7ff?style=for-the-badge&labelColor=161b22" alt="Naukri Contest: Rank 31"/>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">About</h3>
 
@@ -40,7 +40,7 @@ I believe in learning by building, improving through practice, and letting the w
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">Selected Projects</h3>
 
@@ -109,7 +109,7 @@ A capstone project focused on face-recognition attendance and proxy detection.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">Toolkit</h3>
 
@@ -119,7 +119,7 @@ A capstone project focused on face-recognition attendance and proxy detection.
 <br/>
 <sub><b>LANGUAGES</b></sub><br/><br/>
 <img src="https://skillicons.dev/icons?i=java,c,python,js&theme=dark" height="42" alt="Java, C, Python, JavaScript"/><br/><br/>
-<img src="https://img.shields.io/badge/SQL-141416?style=flat-square&labelColor=141416" alt="SQL"/>
+<img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&labelColor=161b22" alt="SQL"/>
 <br/><br/>
 </td>
 <td width="50%" align="center" valign="top">
@@ -147,9 +147,9 @@ A capstone project focused on face-recognition attendance and proxy detection.
 <td colspan="2" align="center">
 <br/>
 <sub><b>CORE COMPUTER SCIENCE</b></sub><br/><br/>
-<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-141416?style=flat-square&labelColor=141416" alt="Data Structures & Algorithms"/>
-<img src="https://img.shields.io/badge/Object-Oriented_Programming-141416?style=flat-square&labelColor=141416" alt="Object-Oriented Programming"/>
-<img src="https://img.shields.io/badge/Data_Communication_%26_Networks-141416?style=flat-square&labelColor=141416" alt="Data Communication & Networks"/>
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-161b22?style=flat-square&labelColor=161b22" alt="Data Structures & Algorithms"/>
+<img src="https://img.shields.io/badge/Object-Oriented_Programming-161b22?style=flat-square&labelColor=161b22" alt="Object-Oriented Programming"/>
+<img src="https://img.shields.io/badge/Data_Communication_%26_Networks-161b22?style=flat-square&labelColor=161b22" alt="Data Communication & Networks"/>
 <br/><br/>
 </td>
 </tr>
@@ -157,7 +157,7 @@ A capstone project focused on face-recognition attendance and proxy detection.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">Problem Solving</h3>
 
@@ -173,7 +173,7 @@ One of my most meaningful coding milestones of 2026.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">Achievements & Leadership</h3>
 
@@ -190,7 +190,7 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <details>
 <summary><b>Developer Journey</b></summary>
@@ -210,16 +210,17 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">GitHub Activity</h3>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lavanyaag23&show_icons=true&hide_border=true&bg_color=0b0b0d&title_color=d4af7a&icon_color=c98b8b&text_color=e4e4e7&rank_icon=github" height="165" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanyaag23&layout=compact&hide_border=true&bg_color=0b0b0d&title_color=d4af7a&text_color=e4e4e7" height="165" alt="Top languages"/>
+<img src="https://img.shields.io/github/followers/lavanyaag23?style=for-the-badge&logo=github&label=Followers&color=7cb7ff&labelColor=161b22" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/lavanyaag23?style=for-the-badge&logo=github&label=Stars&color=a5b4fc&labelColor=161b22" alt="GitHub stars"/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=lavanyaag23&hide_border=true&background=0b0b0d&ring=d4af7a&fire=c98b8b&currStreakLabel=d4af7a&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" width="70%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=lavanyaag23&hide_border=true&background=0d1117&ring=7cb7ff&fire=a5b4fc&currStreakLabel=7cb7ff&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" width="70%" alt="GitHub contribution streak"/>
 
 <img src="https://raw.githubusercontent.com/lavanyaag23/lavanyaag23/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 
@@ -227,7 +228,7 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=1" width="100%" alt=""/>
 
 <h3 align="center">What's Next · 2027</h3>
 
@@ -250,6 +251,6 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <em>“Consistency is quiet. Progress is the proof.”</em>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=2&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=2&section=footer" width="100%" alt=""/>
 
 </div>
