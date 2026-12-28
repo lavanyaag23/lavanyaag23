@@ -1,419 +1,270 @@
-
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Lavanya Agrawal — Computer Science Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0D1117,40:172554,75:312E81,100:0D1117&text=LAVANYA%20AGRAWAL&fontColor=E0E7FF&fontSize=48&fontAlignY=45&desc=COMPUTER%20SCIENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
 
 <br/>
 
-<a href="https://lavanyaagrawal.vercel.app">Portfolio</a>
-&nbsp; ✦ &nbsp;
-<a href="https://github.com/lavanyaag23">GitHub</a>
-&nbsp; ✦ &nbsp;
-<a href="https://linkedin.com/in/lavanya-agrawal-06b57b320">LinkedIn</a>
-&nbsp; ✦ &nbsp;
-<a href="https://leetcode.com/u/lavanyaag07/">LeetCode</a>
+<a href="https://lavanyaagrawal.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=7CB7FF" /></a>&nbsp;
+<a href="https://github.com/lavanyaag23"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=E0E7FF" /></a>&nbsp;
+<a href="https://linkedin.com/in/lavanya-agrawal-06b57b320"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=7CB7FF" /></a>&nbsp;
+<a href="https://leetcode.com/u/lavanyaag07/"><img src="https://img.shields.io/badge/LEETCODE-0D1117?style=for-the-badge&logo=leetcode&logoColor=A5B4FC" /></a>
 
 <br/><br/>
 
-<sub><em>Building skills, solving problems, and turning ideas into code.</em></sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LEETCODE-200%2B%20SOLVED-7CB7FF?style=flat-square&labelColor=161B22" alt="200+ LeetCode problems"/>
-&nbsp;
-<img src="https://img.shields.io/badge/100%20DAYS%20OF%20CODE-2ND%20PLACE-A5B4FC?style=flat-square&labelColor=161B22" alt="2nd place in 100 Days of Code"/>
-&nbsp;
-<img src="https://img.shields.io/badge/NAUKRI%20CAMPUS-RANK%2031-7CB7FF?style=flat-square&labelColor=161B22" alt="Naukri Campus Coding Contest rank 31"/>
+<img src="https://img.shields.io/badge/200%2B_PROBLEMS-7CB7FF?style=flat-square&labelColor=0D1117" />&nbsp;
+<img src="https://img.shields.io/badge/100_DAYS_2ND_PLACE-A5B4FC?style=flat-square&labelColor=0D1117" />&nbsp;
+<img src="https://img.shields.io/badge/NAUKRI_RANK_31-C4B5FD?style=flat-square&labelColor=0D1117" />
 
 </div>
 
----
+<br/>
 
-<h3 align="center">01 / About</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
 
-I'm a Computer Science student at **UPES Dehradun** who enjoys turning problems into solutions — whether through a DSA question, a new feature, or a project built from scratch.
-
-2026 has been a year of consistency and growth. From completing the **100 Days of Code Challenge** and crossing **200+ LeetCode problems** to developing projects and engaging with the developer community, every experience has helped me grow as an engineer.
-
-I believe in learning by building, improving through practice, and letting the work speak for itself.
+<div align="center">
+  <h2>01 &nbsp; / &nbsp; PROFILE</h2>
+</div>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-**EDUCATION**
-
-B.Tech  
-Computer Science Engineering  
-UPES, Dehradun
-
-</td>
-<td width="50%" valign="top">
-
-**DEVELOPER PROFILE**
-
-Aspiring Software Engineer  
-Primary Language: Java  
-Focus: DSA & Software Development
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**INTERESTS**
-
-Problem Solving  
-Full-Stack Development  
-Building Practical Projects
-
-</td>
-<td width="50%" valign="top">
-
-**CURRENT FOCUS**
-
-Placement Preparation  
-Core Computer Science  
-Continuous Learning
-
-</td>
-</tr>
+  <tr>
+    <td width="60%" valign="top">
+      <h3>Hello, World! 👋</h3>
+      <p>I'm <b>Lavanya Agrawal</b>, a Computer Science Engineering student at <b>UPES Dehradun</b>.</p>
+      <p>I enjoy solving problems, developing applications, and exploring technologies that turn ideas into useful software.</p>
+      <p>My journey is built around consistency — practicing Java DSA, developing projects, learning core CS concepts, and growing as a software engineer.</p>
+    </td>
+    <td width="40%" valign="top" align="center">
+      <h3>DEVELOPER SNAPSHOT</h3>
+      <img src="https://img.shields.io/badge/EDUCATION-B.Tech_CSE-7CB7FF?style=flat-square&labelColor=0D1117" /><br/>
+      <img src="https://img.shields.io/badge/PRIMARY-Java-A5B4FC?style=flat-square&labelColor=0D1117" /><br/>
+      <img src="https://img.shields.io/badge/FOCUS-DSA-7CB7FF?style=flat-square&labelColor=0D1117" /><br/>
+      <img src="https://img.shields.io/badge/INTEREST-Full_Stack-A5B4FC?style=flat-square&labelColor=0D1117" /><br/>
+      <img src="https://img.shields.io/badge/GOAL-Software_Engineer-C4B5FD?style=flat-square&labelColor=0D1117" />
+    </td>
+  </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
 
-<h3 align="center">02 / Selected Projects</h3>
+<div align="center">
+
+<h2>02 &nbsp; / &nbsp; TECH ARSENAL</h2>
+<sub>TOOLS I USE · TECHNOLOGIES I EXPLORE · SKILLS I BUILD</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=java,c,python,js,html,css,react,nodejs,mysql,sqlite,git,github,vscode,vercel&theme=dark&perline=7" />
+
+<br/><br/>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>⌘ CodeQuest Arena</h3>
-
-<sub>PLAY · EXPLORE · EXPERIMENT</sub>
-
-A browser-based platform combining interactive games with developer-focused tools.
-
-- 13 browser games
-- Developer Lab tools
-- Bug Hunter & Commit Predictor
-- HTML · CSS · JavaScript
-
-<br/>
-
-<a href="https://codequest-arena-lavanya.vercel.app/"><strong>Explore Live ↗</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🛒 Smart Grocery App</h3>
-
-<sub>A SMARTER WAY TO SHOP</sub>
-
-A grocery application designed to create a convenient shopping experience.
-
-- React-based application
-- Authentication & cart
-- Order tracking & admin dashboard
-- AI chatbot integration
-
-<br/>
-
-<a href="https://github.com/lavanyaag23/smart-grocery-app"><strong>View Repository ↗</strong></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>✦ Personal Portfolio</h3>
-
-<sub>MY WORK · MY JOURNEY · MY DIGITAL SPACE</sub>
-
-A personal portfolio showcasing my projects, skills, and development journey.
-
-- Dark editorial design
-- Gold & rose visual accents
-- Interactive animations
-- Visual effects
-
-<br/>
-
-<a href="https://lavanyaagrawal.vercel.app/"><strong>Visit Portfolio ↗</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>◉ Smart Attendance System</h3>
-
-<sub>MAKING ATTENDANCE SMARTER</sub>
-
-A capstone project focused on face-recognition attendance and proxy detection.
-
-- Face recognition
-- Proxy detection
-- Chatbot integration
-- Java · OpenCV · Python · SQLite
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="25%">
+      <strong>LANGUAGES</strong><br/><br/>
+      Java · C · Python · JavaScript
+    </td>
+    <td align="center" width="25%">
+      <strong>FRONTEND & RUNTIMES</strong><br/><br/>
+      HTML5 · CSS3 · React · Node.js
+    </td>
+    <td align="center" width="25%">
+      <strong>DATABASES</strong><br/><br/>
+      MySQL · SQLite
+    </td>
+    <td align="center" width="25%">
+      <strong>TOOLS & PLATFORMS</strong><br/><br/>
+      Git · GitHub · VS Code · Vercel
+    </td>
+  </tr>
 </table>
 
----
+</div>
 
-<h3 align="center">03 / Toolkit</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
 
 <div align="center">
 
-<sub><strong>LANGUAGES</strong></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=java,c,python,js&theme=dark" height="42" alt="Java, C, Python, JavaScript"/>
-
-<br/><br/>
-
-<sub><strong>FRONTEND</strong></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="42" alt="HTML, CSS, React"/>
-
-<br/><br/>
-
-<sub><strong>BACKEND & DATABASES</strong></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,mysql,sqlite&theme=dark" height="42" alt="Node.js, MySQL, SQLite"/>
-
-<br/><br/>
-
-<sub><strong>TOOLS & DEPLOYMENT</strong></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" height="42" alt="Git, GitHub, VS Code, Vercel"/>
-
-<br/><br/>
-
-<sub><strong>CORE COMPUTER SCIENCE</strong></sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-161B22?style=flat-square&labelColor=161B22" alt="Data Structures and Algorithms"/>
-<img src="https://img.shields.io/badge/Object--Oriented%20Programming-161B22?style=flat-square&labelColor=161B22" alt="Object Oriented Programming"/>
-<img src="https://img.shields.io/badge/Data%20Communication%20%26%20Networks-161B22?style=flat-square&labelColor=161B22" alt="Data Communication and Networks"/>
+<h2>03 &nbsp; / &nbsp; SELECTED WORKS</h2>
+<sub>PROJECTS BUILT THROUGH CURIOSITY AND EXPERIMENTATION</sub>
 
 </div>
 
----
-
-<h3 align="center">04 / Problem Solving</h3>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/200%2B-LEETCODE%20PROBLEMS-7CB7FF?style=for-the-badge&labelColor=161B22" alt="200 plus LeetCode problems"/>
-&nbsp;
-<img src="https://img.shields.io/badge/100%20DAYS-COMPLETED-A5B4FC?style=for-the-badge&labelColor=161B22" alt="100 Days completed"/>
-
-</div>
-
-### 100 Days of Code
-
-**UPES ACM & ACM-W · 2nd Place**
-
-One of my most meaningful coding milestones of 2026.
-
-- Consistent Java DSA practice
-- LeetCode and ACM problem-solving
-- Weekly contests and debugging activities
-- Strengthened problem-solving and coding consistency
-
-<div align="center">
-
-<a href="https://github.com/lavanyaag23/100DaysDSAChallenge">
-<img src="https://img.shields.io/badge/100%20DAYS%20REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="100 Days Repository"/>
-</a>
-&nbsp;
-<a href="https://leetcode.com/u/lavanyaag07/">
-<img src="https://img.shields.io/badge/LEETCODE%20PROFILE-161B22?style=for-the-badge&logo=leetcode&logoColor=7CB7FF" alt="LeetCode Profile"/>
-</a>
-
-</div>
-
----
-
-<h3 align="center">05 / Achievements & Leadership</h3>
+<br/>
 
 <table>
-<tr>
-<td width="35%" valign="top">
-
-**COMPETITIVE PROGRAMMING**
-
-</td>
-<td valign="top">
-
-🥈 2nd Place — 100 Days of Code Challenge
-
-🏅 Rank 31 — Naukri Campus Coding Contest
-
-🧩 200+ LeetCode Problems Solved
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**RECOGNITION**
-
-</td>
-<td valign="top">
-
-🎖️ CampusCrew 100K Milestone Honor
-
-🏆 LeetCode 50-Day Coding Badge
-
-🦈 GitHub Pull Shark ×2
-
-⚡ GitHub Quickdraw
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**LEADERSHIP**
-
-</td>
-<td valign="top">
-
-Convenor — Hour of AI (HOAI), UPES ACM & ACM-W
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/PROJECT_01-7CB7FF?style=for-the-badge&labelColor=0D1117" />
+        <h3>⚡ CodeQuest Arena</h3>
+        <sub>INTERACTIVE WEB PLATFORM</sub>
+      </div>
+      <p>A browser-based platform combining interactive games and developer tools.</p>
+      <ul>
+        <li>13 browser games</li>
+        <li>Developer Lab tools</li>
+        <li>Bug Hunter & Commit Predictor</li>
+      </ul>
+      <div align="center">
+        <img src="https://img.shields.io/badge/HTML-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
+        <img src="https://img.shields.io/badge/CSS-0D1117?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+        <br/><br/>
+        <a href="https://codequest-arena-lavanya.vercel.app/"><strong>EXPLORE PROJECT ↗</strong></a>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/PROJECT_02-A5B4FC?style=for-the-badge&labelColor=0D1117" />
+        <h3>🛒 Smart Grocery App</h3>
+        <sub>FULL-STACK APPLICATION</sub>
+      </div>
+      <p>A grocery application designed to deliver a convenient shopping experience.</p>
+      <ul>
+        <li>Authentication & shopping cart</li>
+        <li>Order tracking & admin dashboard</li>
+        <li>AI chatbot integration</li>
+      </ul>
+      <div align="center">
+        <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933" />
+        <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+        <br/><br/>
+        <a href="https://github.com/lavanyaag23/smart-grocery-app"><strong>VIEW REPOSITORY ↗</strong></a>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/PROJECT_03-C4B5FD?style=for-the-badge&labelColor=0D1117" />
+        <h3>✦ Personal Portfolio</h3>
+        <sub>PERSONAL DEVELOPER WEBSITE</sub>
+      </div>
+      <p>A digital space showcasing my work, skills, and development journey.</p>
+      <ul>
+        <li>Dark editorial design with gold & rose accents</li>
+        <li>Interactive animations & visual effects</li>
+        <li>Fully responsive layout</li>
+      </ul>
+      <div align="center">
+        <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
+        <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=7CB7FF" />
+        <br/><br/>
+        <a href="https://lavanyaagrawal.vercel.app/"><strong>VISIT PORTFOLIO ↗</strong></a>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/PROJECT_04-7CB7FF?style=for-the-badge&labelColor=0D1117" />
+        <h3>◉ Smart Attendance System</h3>
+        <sub>FACE RECOGNITION · PROXY DETECTION</sub>
+      </div>
+      <p>A capstone project focused on smart attendance and proxy detection.</p>
+      <ul>
+        <li>Face recognition via OpenCV</li>
+        <li>Automated proxy detection</li>
+        <li>Chatbot integration & SQLite logging</li>
+      </ul>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00" />
+        <img src="https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=5C3EE8" />
+        <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57" />
+        <br/><br/>
+        <a href="https://github.com/lavanyaag23"><strong>VIEW ON GITHUB ↗</strong></a>
+      </div>
+    </td>
+  </tr>
 </table>
 
----
-
-<h3 align="center">06 / GitHub Activity</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/lavanyaag23?style=flat-square&logo=github&label=Followers&color=7cb7ff&labelColor=161b22" alt="GitHub followers"/>
-&nbsp;
-<img src="https://img.shields.io/github/stars/lavanyaag23?style=flat-square&logo=github&label=Stars&color=a5b4fc&labelColor=161b22" alt="GitHub stars"/>
+<h2>04 &nbsp; / &nbsp; THE CONSISTENCY LOG</h2>
+
+<img src="https://img.shields.io/badge/100_DAYS_OF_CODE-CHALLENGE_COMPLETED-7CB7FF?style=for-the-badge&labelColor=0D1117" />
+
+<h3>🥈 2nd Place</h3>
+<sub>JAVA DSA · PROBLEM SOLVING · CONSISTENT PRACTICE</sub>
 
 <br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=lavanyaag23&hide_border=true&background=0d1117&ring=7cb7ff&fire=a5b4fc&currStreakLabel=7cb7ff&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" width="75%" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/lavanyaag23/lavanyaag23/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
-
-</div>
-
----
-
-<h3 align="center">07 / The Next Chapter</h3>
-
-<div align="center">
 
 <table>
-<tr>
-<td align="center" width="33%">
-
-**01**
-
-<br/>
-
-Java & DSA
-
-</td>
-<td align="center" width="33%">
-
-**02**
-
-<br/>
-
-Placement Preparation
-
-</td>
-<td align="center" width="33%">
-
-**03**
-
-<br/>
-
-Core CS Fundamentals
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-**04**
-
-<br/>
-
-Impactful Projects
-
-</td>
-<td align="center">
-
-**05**
-
-<br/>
-
-Open Source
-
-</td>
-<td align="center">
-
-**06**
-
-<br/>
-
-Consistent Growth
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="33%">
+      <strong>200+</strong><br/>
+      LeetCode Problems
+    </td>
+    <td align="center" width="33%">
+      <strong>100 Days</strong><br/>
+      Coding Challenge
+    </td>
+    <td align="center" width="33%">
+      <strong>Rank 31</strong><br/>
+      Naukri Campus Contest
+    </td>
+  </tr>
 </table>
 
-<sub>2027 — Focused on becoming a stronger software engineer.</sub>
+<br/>
+
+<a href="https://github.com/lavanyaag23/100DaysDSAChallenge"><img src="https://img.shields.io/badge/100_DAYS_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=7CB7FF" /></a>&nbsp;
+<a href="https://leetcode.com/u/lavanyaag07/"><img src="https://img.shields.io/badge/LEETCODE_PROFILE-0D1117?style=for-the-badge&logo=leetcode&logoColor=A5B4FC" /></a>
 
 </div>
 
----
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
 
 <div align="center">
 
-<h3>Let's connect.</h3>
+<h2>05 &nbsp; / &nbsp; RECOGNITION & LEADERSHIP</h2>
 
-Always open to learning, collaborating, and building something meaningful.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/🥈-2ND_PLACE-7CB7FF?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>100 Days of Code Challenge</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/badge/🏅-RANK_31-A5B4FC?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Naukri Campus Coding Contest</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🎖️-100K_MILESTONE-C4B5FD?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>CampusCrew Honor</strong>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/🏆-50_DAY_BADGE-7CB7FF?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>LeetCode Coding Badge</strong>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<a href="https://linkedin.com/in/lavanya-agrawal-06b57b320">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-7CB7FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=161B22" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://github.com/lavanyaag23">
-<img src="https://img.shields.io/badge/GitHub-Follow-A5B4FC?style=flat-square&logo=github&logoColor=white&labelColor=161B22" alt="GitHub"/>
-</a>
-&nbsp;
-<a href="https://lavanyaagrawal.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7CB7FF?style=flat-square&logo=vercel&logoColor=white&labelColor=161B22" alt="Portfolio"/>
-</a>
-
-<br/><br/>
-
-<sub><em>“Consistency is quiet. Progress is the proof.”</em></sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=2&section=footer" width="100%" alt=""/>
+<h3>LEADERSHIP</h3>
+<p><strong>Convenor — Hour of Artificial Intelligence (HOAI)</strong><br/>UPES ACM & ACM-W</p>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
+
+<div align="center">
+
+<h2>06 &nbsp; / &nbsp; GITHUB DASHBOARD</h2>
+<sub>MY OPEN-SOURCE ACTIVITY AND CONTRIBUTION JOURNEY</sub>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lavanyaag23&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CB7FF&icon_color=A5B4FC&text_color=E4E4E7" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanyaag23&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CB7FF&text_color=E4E4E7" />
+
+<br/><br/>
+
+<i
