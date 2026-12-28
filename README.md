@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Lavanya+%F0%9F%91%8B;B.Tech+CSE+Student+%40+UPES+Dehradun+%F0%9F%8E%93;Java+%7C+React+%7C+DSA+Enthusiast+%F0%9F%92%BB;100+Days+of+Code+%F0%9F%94%A5+%E2%80%94+Active+%26+Grinding;Open+Source+Contributor+%F0%9F%A4%9D;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Lavanya+%F0%9F%91%8B;B.Tech+CSE+Student+%40+UPES+Dehradun+%F0%9F%8E%93;Java+%7C+React+%7C+DSA+Enthusiast+%F0%9F%92%BB;100+Days+DSA+Challenge+%E2%80%94+Completed+%E2%9C%85;Open+Source+Contributor+%F0%9F%A4%9D;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,10 +15,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A78BFA?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/lavanya-agrawal-06b57b320)
 &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-34d399?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117)](https://lavanyaagrawal.vercel.app)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2&section=header" width="100%"/>
 
 </div>
 
@@ -31,14 +27,13 @@ public class Lavanya {
     String university  = "UPES Dehradun — B.Tech CSE (3rd Year)";
     double cgpa        = 8.84;
     String[] focus     = { "DSA in Java", "Frontend Dev", "Full-Stack", "Open Source" };
-    String challenge   = "100 Days of Code 🔥";
+    String milestone   = "100 Days DSA Challenge ✅";
     String goal        = "Software Engineer @ a product-driven company";
     String funFact     = "I debug with coffee ☕ and commit at midnight 🌙";
 
     String[] currentlyBuilding = {
         "CodeQuest Arena — a multi-game browser hub with a dark-neon glassmorphic UI",
         "Personal portfolio site — dark gold/rose editorial theme with rich VFX",
-        "Java DSA structured repository",
         "LeetCode daily problem solving"
     };
 
@@ -93,14 +88,13 @@ public class Lavanya {
 
 | &nbsp; | Project | Description | Tech |
 |:---:|--------|------------|------|
-| 🎮 | **[CodeQuest Arena](https://codequest-arena-lavanya.vercel.app)** | Multi-game browser hub — 13 games plus Developer Lab tools (Bug Hunter, Commit Predictor & more) in a dark-neon glassmorphic UI | `HTML` `CSS` `JavaScript` |
+| 🔥 | **[100 Days DSA Challenge](PASTE_DSA_REPO_LINK)** | Completed 100 days of DSA practice, from arrays to graphs | `Java` |
+| 🎮 | **[CodeQuest Arena](https://codequest-arena-lavanya.vercel.app)** | Multi-game browser hub — 13 games plus Developer Lab tools (Bug Hunter, Commit Predictor & more) | `HTML` `CSS` `JavaScript` |
 | 🌐 | **[Portfolio Website](https://lavanyaagrawal.vercel.app)** | Dark gold/rose editorial portfolio with rich VFX & animations | `HTML` `CSS` `JavaScript` |
 | 🛒 | **Smart Grocery App** | Grocery platform with auth, cart, dashboard & AI chatbot | `React` `JavaScript` `AI` |
 | 🎓 | **Smart Attendance System** | Face recognition attendance with proxy detection & chatbot | `Java` `OpenCV` `Python` `SQLite` |
 
 </div>
-
-> 💡 **Currently shipping:** CodeQuest Arena and my portfolio site — both actively iterated on, live, and evolving weekly.
 
 ---
 
@@ -115,19 +109,11 @@ public class Lavanya {
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lavanyaag23&theme=tokyonight"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lavanyaag23&theme=tokyonight&utcOffset=5.5"/>
 
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=lavanyaag23&theme=tokyonight&hide_border=true"/>
 
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lavanyaag23&theme=tokyo-night&hide_border=true&area=true"/>
 
@@ -141,19 +127,17 @@ public class Lavanya {
 
 <img src="https://raw.githubusercontent.com/lavanyaag23/lavanyaag23/output/github-contribution-grid-snake-dark.svg" />
 
-<sub>✨ Powered by the <a href="https://github.com/marketplace/actions/generate-snake-game-from-github-contribution-grid">snake action</a> — add this workflow to your profile repo to activate it.</sub>
-
 </div>
 
 ---
 
-## 🏅 GitHub Achievements
+## 🏅 Achievements
 
 <div align="center">
 
 🦈 **Pull Shark ×2** &nbsp;&nbsp;|&nbsp;&nbsp;
 ⚡ **Quickdraw** &nbsp;&nbsp;|&nbsp;&nbsp;
-💻 **100 Days of Code** &nbsp;&nbsp;|&nbsp;&nbsp;
+💻 **100 Days DSA Challenge** &nbsp;&nbsp;|&nbsp;&nbsp;
 🚀 **Open Source Contributor**
 
 </div>
@@ -162,7 +146,7 @@ public class Lavanya {
 
 ## 🌱 Currently Learning
 
-- 🔢 **Data Structures & Algorithms** — Arrays → DP → Graphs
+- 🔢 **Data Structures & Algorithms** — revision, DP & advanced graphs
 - ⚛️ **React.js** — hooks, components, state management
 - 🧩 **Problem Solving** on LeetCode daily
 - 🤝 **Open Source** contribution workflow
@@ -180,14 +164,13 @@ public class Lavanya {
 </div>
 
 ---
-## 📈 2026 Goals
+
+## 📈 2027 Goals
 
 | Goal | Status |
 |------|:------:|
-| 🎯 Solve 200+ DSA problems | ✅ Completed |
-| 🔥 Complete 100 Days of Code | ✅ Completed |
 | ☕ Strengthen Java fundamentals | 🔄 In Progress |
-| 🛠️ Build 3+ projects | 🔄 In Progress |
+| 🛠️ Build and ship more projects | 🔄 In Progress |
 | 🤝 Contribute to open source | 🔄 In Progress |
 | 💼 Secure SDE internship | 🎯 Target |
 
