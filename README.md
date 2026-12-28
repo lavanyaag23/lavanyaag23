@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0d,45:2a1d1a,75:7a4f4f,100:d4af7a&height=280&section=header&text=LAVANYA%20AGRAWAL&fontSize=52&fontColor=f5e6d3&fontAlignY=36&desc=SOFTWARE%20%C2%B7%20DSA%20%C2%B7%20FRONTEND&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Lavanya Agrawal"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=1200&color=C9A27E&center=true&vCenter=true&width=700&lines=Computer+Science+Student+%40+UPES+Dehradun;Java+%7C+Data+Structures+%26+Algorithms;Aspiring+Software+Engineer;200%2B+LeetCode+Problems+Solved;100+Days+of+Code+%E2%80%94+Completed" alt="Computer Science student, Java and DSA, aspiring software engineer"/>
-
-<br/>
+<img src="./assets/header.svg" width="100%" alt="Lavanya Agrawal, Computer Science Engineering"/>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-141416?style=for-the-badge&logo=vercel&logoColor=d4af7a)](https://lavanyaagrawal.vercel.app)
 [![GitHub](https://img.shields.io/badge/GITHUB-141416?style=for-the-badge&logo=github&logoColor=d4af7a)](https://github.com/lavanyaag23)
@@ -25,9 +21,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=ABOUT&fontSize=22&fontColor=d4af7a" width="100%" alt="About"/>
-</div>
+<h3 align="center">About</h3>
 
 I'm a Computer Science student who enjoys turning a problem into a solution, whether through a DSA question, a new feature, or a project built from scratch.
 
@@ -37,7 +31,7 @@ I believe in learning by building, improving through practice, and letting the w
 
 | | |
 |:--|:--|
-| **Education** | B.Tech, Computer Science Engineering · UPES, Dehradun |
+| **Education** | B.Tech, Computer Science Engineering |
 | **Role** | Aspiring Software Engineer |
 | **Primary language** | Java |
 | **Focus** | DSA, Software Development |
@@ -48,9 +42,7 @@ I believe in learning by building, improving through practice, and letting the w
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=SELECTED%20PROJECTS&fontSize=22&fontColor=d4af7a" width="100%" alt="Selected Projects"/>
-</div>
+<h3 align="center">Selected Projects</h3>
 
 <table>
 <tr>
@@ -119,9 +111,7 @@ A capstone project focused on face-recognition attendance and proxy detection.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=TOOLKIT&fontSize=22&fontColor=d4af7a" width="100%" alt="Toolkit"/>
-</div>
+<h3 align="center">Toolkit</h3>
 
 <table>
 <tr>
@@ -169,11 +159,9 @@ A capstone project focused on face-recognition attendance and proxy detection.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=PROBLEM%20SOLVING&fontSize=22&fontColor=d4af7a" width="100%" alt="Problem Solving"/>
-</div>
+<h3 align="center">Problem Solving</h3>
 
-**100 Days of Code · UPES ACM & ACM-W · 2nd Place**
+**100 Days of Code · ACM & ACM-W · 2nd Place**
 
 One of my most meaningful coding milestones of 2026.
 
@@ -187,9 +175,7 @@ One of my most meaningful coding milestones of 2026.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=ACHIEVEMENTS%20%26%20LEADERSHIP&fontSize=22&fontColor=d4af7a" width="100%" alt="Achievements & Leadership"/>
-</div>
+<h3 align="center">Achievements & Leadership</h3>
 
 | Recognition | Detail |
 |:--|:--|
@@ -197,7 +183,7 @@ One of my most meaningful coding milestones of 2026.
 | **Rank 31** | Naukri Campus Coding Contest |
 | **200+ problems** | Solved on LeetCode |
 | **100K Milestone Honor** | CampusCrew |
-| **Convenor** | Hour of AI (HOAI), UPES ACM & ACM-W |
+| **Convenor** | Hour of AI (HOAI), ACM & ACM-W |
 | **Badges** | LeetCode 50 Day · GitHub Pull Shark ×2 · GitHub Quickdraw |
 
 Active participant in coding challenges and developer initiatives, with a strong interest in collaboration, open-source contribution, and continuous learning.
@@ -206,9 +192,10 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=DEVELOPER%20JOURNEY&fontSize=22&fontColor=d4af7a" width="100%" alt="Developer Journey"/>
-</div>
+<details>
+<summary><b>Developer Journey</b></summary>
+<br/>
+
 
 | Milestone | What it represents |
 |:--|:--|
@@ -216,16 +203,16 @@ Active participant in coding challenges and developer initiatives, with a strong
 | 100 Days of Code | Completing a structured coding challenge |
 | 200+ LeetCode | Consistent practice |
 | Project Development | Turning ideas into working applications |
-| UPES ACM & ACM-W | Community, collaboration, and leadership |
+| ACM & ACM-W | Community, collaboration, and leadership |
 | 2027 | Placements and stronger engineering skills |
+
+</details>
 
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=GITHUB%20ACTIVITY&fontSize=22&fontColor=d4af7a" width="100%" alt="GitHub Activity"/>
-</div>
+<h3 align="center">GitHub Activity</h3>
 
 <div align="center">
 
@@ -242,9 +229,7 @@ Active participant in coding challenges and developer initiatives, with a strong
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0d,50:d4af7a,100:0b0b0d&height=1" width="100%" alt=""/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141416,100:3a2a22&height=64&text=WHAT%27S%20NEXT%20%C2%B7%202027&fontSize=22&fontColor=d4af7a" width="100%" alt="What's Next · 2027"/>
-</div>
+<h3 align="center">What's Next · 2027</h3>
 
 - Strengthen Java and DSA
 - Prepare for placement opportunities
