@@ -267,4 +267,74 @@
 
 <br/><br/>
 
-<i
+<img width="75%" src="https://streak-stats.demolab.com?user=lavanyaag23&hide_border=true&background=0D1117&ring=7CB7FF&fire=A5B4FC&currStreakLabel=7CB7FF&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/lavanyaag23/lavanyaag23/output/github-contribution-grid-snake.svg" width="100%" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
+
+<div align="center">
+
+<h2>07 &nbsp; / &nbsp; WHAT'S NEXT?</h2>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/01-7CB7FF?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Java & DSA</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/02-A5B4FC?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Placement Preparation</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/03-C4B5FD?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Core CS</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/04-7CB7FF?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Practical Projects</strong>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/05-A5B4FC?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Open Source</strong>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/06-C4B5FD?style=for-the-badge&labelColor=0D1117" /><br/><br/>
+      <strong>Continuous Growth</strong>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=312E81&height=2&section=header" width="100%" />
+
+<div align="center">
+
+<h2>LET'S BUILD SOMETHING MEANINGFUL.</h2>
+<sub>Always open to learning, collaborating, and connecting with fellow developers.</sub>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/lavanya-agrawal-06b57b320"><img src="https://img.shields.io/badge/LinkedIn-Connect-7CB7FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>&nbsp;
+<a href="https://github.com/lavanyaag23"><img src="https://img.shields.io/badge/GitHub-Follow-A5B4FC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>&nbsp;
+<a href="https://lavanyaagrawal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-C4B5FD?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+
+<br/><br/>
+
+<sub><i>“Consistency is quiet. Progress is the proof.”</i></sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7cb7ff,100:0d1117&height=3&section=footer" width="100%" />
+
+</div>
+
+
